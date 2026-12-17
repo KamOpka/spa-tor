@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>СПА-студия «ТОР» — Массаж, кедровая бочка и СПА-программы в Смоленске</title>
+  <meta name="description" content="СПА-студия «ТОР» Елизаветы Шашкиной в Смоленске на ул. Крупской, 64В. СПА-программы для одного и двоих, японская правка лица Коруги, кедровая бочка, стоун-терапия и подарочные сертификаты. Работаем с 09:00 до 01:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Mercury Navigation -->
+  <header class="site-nav" id="siteNav">
+    <a href="#top" class="nav-brand" aria-label="СПА-студия ТОР — На главную">
+      <svg class="nav-mark" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.4" opacity="0.9"/>
+        <ellipse cx="14" cy="14" rx="5.5" ry="12" stroke="currentColor" stroke-width="1.1" opacity="0.55"/>
+        <circle cx="14" cy="14" r="3" fill="currentColor"/>
+      </svg>
+      <span>ТОР СПА</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Основная навигация">
+      <a href="#programs" class="nav-link">Программы</a>
+      <a href="#rituals" class="nav-link">Ритуалы</a>
+      <a href="#pricing" class="nav-link">Цены</a>
+      <a href="#faq" class="nav-link">Вопросы</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="tel:+79036493362" class="nav-phone">+7 (903) 649-33-62</a>
+      <button type="button" class="btn btn--primary" data-open-booking>Записаться</button>
+      <button type="button" class="nav-burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-list" aria-label="Мобильное меню">
+      <a href="#programs" class="mobile-menu-link">Программы</a>
+      <a href="#rituals" class="mobile-menu-link">Ритуалы</a>
+      <a href="#pricing" class="mobile-menu-link">Цены</a>
+      <a href="#faq" class="mobile-menu-link">Вопросы</a>
+    </nav>
+    <div class="mobile-menu-meta">
+      <span>Смоленск, ул. Крупской, д. 64В · 09:00–01:00</span>
+      <a href="tel:+79036493362">+7 (903) 649-33-62</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Section 1: Atmospheric Opening (Dark #171721) -->
+    <section class="hero" data-nav-theme="dark" aria-label="Главный экран">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero-tor.jpg" alt="" class="hero-img" fetchpriority="high">
+        <div class="hero-veil"></div>
+      </div>
+
+      <div class="narrative hero-content">
+        <div class="centered-copy">
+          <h1 class="t-display split-heading">Глубокий отдых, который возвращает силы за один вечер</h1>
+          <p class="t-lead hero-lead">СПА-программы для одного и двоих, кедровая бочка, японская правка лица Коруги и массаж в Смоленске до часа ночи.</p>
+
+          <div class="hero-actions">
+            <form class="hero-capsule" id="heroQuickForm">
+              <label for="heroQuickInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;">Ваш телефон или желаемая программа</label>
+              <input type="text" id="heroQuickInput" class="hero-capsule-input" placeholder="Телефон или программа">
+              <button type="submit" class="btn btn--primary">Записаться</button>
+            </form>
+            <a href="#pricing" class="btn btn--glass">Смотреть цены</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="hero-disclosure">
+          <span><strong>ул. Крупской, 64В</strong> · Смоленск</span>
+          <span>Ежедневно <strong>09:00–01:00</strong></span>
+          <span>Рейтинг <strong>5.0</strong> · студия Елизаветы Шашкиной</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Immersive Tabbed Program Explorer (Dark #171721) -->
+    <section class="section-dark" id="programs" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="showcase-split">
+          <div class="reveal">
+            <h2 class="t-compact tab-heading split-heading">Всё для перезагрузки тела. В одном пространстве.</h2>
+
+            <div class="mercury-tabs" role="tablist" aria-label="Направления студии">
+              <button type="button" class="mercury-tab is-active" role="tab" aria-selected="true" data-tab="spa">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>СПА-программы для одного и двоих</span>
+                <span class="mercury-tab-desc">Кедровая фитобочка, скрабирование, тёплый душ и полноценный массаж тела. В декабре по будням действует скидка на «Душевное равновесие».</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="massage">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Авторский массаж и Коруги</span>
+                <span class="mercury-tab-desc">СПА-массаж Елизаветы Шашкиной, японская правка лица Коруги, стоун-терапия горячими камнями и аромамассаж маслами DoTerra.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="bath">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Кедровая бочка и банные ритуалы</span>
+                <span class="mercury-tab-desc">Фитопарение на сибирских травах в двухместной кедровой бочке, а также выездные банные СПА-программы для одного, пары или компании.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="gifts">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Подарочные сертификаты</span>
+                <span class="mercury-tab-desc">Печатный сертификат в крафтовом конверте или электронная версия на любую сумму от 1 000 ₽ и на любую СПА-программу.</span>
+              </button>
+            </div>
+
+            <button type="button" class="tab-action-link" data-open-booking>
+              Подобрать программу с мастером <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="program-panel reveal" id="programPanel" aria-live="polite">
+            <div class="panel-nav">
+              <span class="panel-nav-item is-active" id="panelTabLabel">СПА-программы</span>
+              <span class="panel-nav-item">Смоленск · 09:00–01:00</span>
+              <span class="panel-nav-item">По записи</span>
+            </div>
+
+            <div class="panel-kpis">
+              <div>
+                <div class="panel-kpi-label" id="panelKpi1Label">Стоимость от</div>
+                <div class="panel-kpi-value" id="panelKpi1Val">3 100 ₽</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi2Label">Длительность</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi2Val">90–150 мин</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi3Label">Формат</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi3Val">1 или 2 гостя</div>
+              </div>
+            </div>
+
+            <div class="panel-list-head">
+              <span>Программа / ритуал</span>
+              <span>Стоимость</span>
+            </div>
+
+            <div class="panel-rows" id="panelRows">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Studio Proof Highlights & Wide Editorial Testimonial (Dark #171721) -->
+    <section class="section-dark section-dark--tight" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="highlights-strip reveal">
+          <span>С 2016 года в Смоленске</span>
+          <span>Рейтинг 5.0 в ВК и на картах</span>
+          <span>Масла DoTerra и травы</span>
+          <span>Приём до 01:00 ночи</span>
+          <span>117+ живых отзывов</span>
+        </div>
+
+        <article class="portrait-testimonial reveal">
+          <img src="assets/founder-studio.jpg" alt="Елизавета Шашкина в кабинете СПА-студии ТОР" class="portrait-testimonial-img" loading="lazy">
+          <div class="portrait-testimonial-veil" aria-hidden="true"></div>
+          <div class="portrait-testimonial-body">
+            <span class="portrait-tag">Отзыв о Коруги и массаже лица</span>
+            <div>
+              <p class="portrait-quote">«Это был не просто массаж — это как нажать кнопку „перезагрузка“ для лица. Кожа сияющая, овал чётче, а все зажимы будто стёрли ластиком. Руки уверенные, но такие бережные, что хотелось остаться на этом сеансе навсегда».</p>
+              <div class="portrait-author">Стелла Александровна</div>
+              <div class="portrait-role">Гостья студии · отзыв в группе ВКонтакте</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Pale Lavender Editorial Chapter — Ruled 2-Col Capability Grid -->
+    <section class="section-light" id="rituals" data-nav-theme="light">
+      <div class="narrative">
+        <div class="ruled-header reveal">
+          <h2 class="t-chapter split-heading">Усталость копится месяцами. Снять её можно за один вечер.</h2>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/stone-massage.jpg" alt="Стоун-терапия горячими базальтовыми камнями в СПА-студии ТОР" loading="lazy">
+              <span class="stage-pill">80 мин · от 3 300 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Стоун-терапия горячими камнями</h3>
+            <p class="t-body capability-copy">Тёплые базальтовые камни прогревают глубокие мышцы спины и снимают спазм, который не уходит после обычного сна.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/korugi-face.jpg" alt="Японская правка лица Коруги в СПА-студии ТОР" loading="lazy">
+              <span class="stage-pill">80 мин · от 3 500 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Коруги — японская правка лица</h3>
+            <p class="t-body capability-copy">Глубокая скульптурная проработка снимает отёчность, расслабляет жевательные зажимы и возвращает чёткий контур лица.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/cedar-barrel.jpg" alt="Двухместная кедровая фитобочка на травах" loading="lazy">
+              <span class="stage-pill">10–15 мин · от 800 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Кедровая бочка на сибирских травах</h3>
+            <p class="t-body capability-copy">Мягкий травяной пар раскрывает поры и разогревает тело перед массажем — голова остаётся снаружи, поэтому дышится легко.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/sauna-herbs.jpg" alt="Банная СПА-программа с дубовым веником и травами" loading="lazy">
+              <span class="stage-pill">Для 1–3 гостей · от 10 500 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Банные СПА-программы с веником</h3>
+            <p class="t-body capability-copy">Полноценный банный ритуал с парением дубовым веником, травами, мёдом и купелью — для отдыха вдвоём или в компании друзей.</p>
+          </article>
+        </div>
+
+        <!-- Section 5A: Alternating 496x620 Portrait — Gift Certificates -->
+        <div class="alternating-block">
+          <div class="portrait-stage reveal">
+            <img src="assets/gift-certificate.jpg" alt="Фирменные печатные подарочные сертификаты СПА-студии ТОР" loading="lazy">
+          </div>
+
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Подарок, который не останется на полке</h3>
+            <p class="t-body">Подарочный сертификат в СПА-студию «ТОР» можно оформить на конкретную программу или на любую сумму от 1 000 ₽ — в красивом крафтовом конверте или в электронном виде за 5 минут.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Номинал от 1 000 ₽ или готовая программа для одного и двоих</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Печатный конверт в студии или мгновенная отправка онлайн</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Получатель сам выбирает удобный день и время до 01:00</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <button type="button" class="btn btn--primary" data-open-booking data-service="Подарочный сертификат" data-format="В подарок">Оформить сертификат</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 5B: Alternating 496x620 — Mercury Luminous Conceptual Object -->
+        <div class="alternating-block">
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Один мастер, тишина и никакого потока</h3>
+            <p class="t-body">В студии «ТОР» сеанс подстраивается под ваше состояние: давление, температуру, выбор эфирных масел DoTerra и длительность. Вы приходите в закрытое камерное пространство — без спешки и очередей.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Открыты до 01:00 ночи — удобно приехать после работы</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Натуральные масла DoTerra и сибирские фитосборы</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Выгодные абонементы на курсы из 10 сеансов</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <button type="button" class="btn btn--secondary-light" data-open-booking>Выбрать время <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+
+          <div class="luminous-stage reveal" aria-label="Схема СПА-ритуала в студии ТОР">
+            <svg class="luminous-svg" viewBox="0 0 496 620" fill="none" aria-hidden="true">
+              <defs>
+                <radialGradient id="torGlow" cx="50%" cy="46%" r="48%">
+                  <stop offset="0%" stop-color="#8eb8ff" stop-opacity="0.22"/>
+                  <stop offset="55%" stop-color="#5266eb" stop-opacity="0.1"/>
+                  <stop offset="100%" stop-color="#171721" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="softHalo" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="12"/>
+                </filter>
+              </defs>
+              <rect width="496" height="620" fill="url(#torGlow)"/>
+              <g filter="url(#softHalo)" opacity="0.55">
+                <ellipse cx="248" cy="285" rx="140" ry="185" stroke="#c3d2ff" stroke-width="2" transform="rotate(-18 248 285)"/>
+                <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-width="1.5" transform="rotate(24 248 285)"/>
+              </g>
+              <ellipse cx="248" cy="285" rx="140" ry="185" stroke="#ededf3" stroke-opacity="0.24" stroke-width="1" transform="rotate(-18 248 285)"/>
+              <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-opacity="0.32" stroke-width="1" transform="rotate(24 248 285)"/>
+              <ellipse cx="248" cy="285" rx="76" ry="118" stroke="#ededf3" stroke-opacity="0.2" stroke-width="1" transform="rotate(-4 248 285)"/>
+              <circle cx="248" cy="285" r="46" stroke="#ededf3" stroke-opacity="0.28" stroke-width="1"/>
+              <circle cx="152" cy="196" r="4" fill="#ededf3"/>
+              <circle cx="348" cy="242" r="5" fill="#9fb0ff"/>
+              <circle cx="248" cy="285" r="6" fill="#ededf3"/>
+            </svg>
+
+            <div class="luminous-top">
+              <span>Ритуал «ТОР»</span>
+              <span>90–150 минут тишины</span>
+            </div>
+
+            <div class="luminous-pills">
+              <span class="luminous-chip">01 · Прогрев в кедровой бочке с травами</span>
+              <span class="luminous-chip">02 · Скрабирование и ароматерапия DoTerra</span>
+              <span class="luminous-chip">03 · Глубокий СПА-массаж или правка Коруги</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 6: Centered Customer Quote Pause (no card chrome) -->
+        <div class="quote-pause reveal">
+          <blockquote class="t-quote">«Шикарное место для релакса: кедровая бочка, в которую поступает пар с сибирскими травами, ароматы в воздухе — просто сказка, массаж, парилка с дубовым веником. Спасибо Лизе за создание душевной и уютной ауры!»</blockquote>
+          <div class="quote-pause-author">Настюшка Жаворонкова</div>
+          <div class="quote-pause-role">Отзыв из темы гостей СПА-студии «ТОР» ВКонтакте</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Unified White Pricing Comparison Panel (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="pricing" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy pricing-intro reveal">
+          <h2 class="t-heading-lg split-heading">Прозрачные цены на программы и массаж</h2>
+          <p class="t-body">Выберите категорию и нажмите на любую услугу, чтобы записаться или оформить её в подарок.</p>
+        </div>
+
+        <div class="pricing-shell reveal">
+          <div class="pricing-controls">
+            <div class="pricing-filter-pills" role="tablist" aria-label="Категории прайса">
+              <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">Все услуги</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="spa">СПА-программы</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="massage">Массаж</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="face">Лицо и бочка</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="bath">Баня и подарки</button>
+            </div>
+            <span class="pricing-note">После 20:00 и в выходные действует вечерний тариф</span>
+          </div>
+
+          <!-- Top 3 Highlighted Signature Offers -->
+          <div class="pricing-trio">
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name plan-name--accent">Душевное равновесие</h3>
+                <div class="t-quote plan-price">от 4 080 ₽</div>
+                <p class="plan-desc">Хит студии: кедровая бочка, скрабирование, душ и расслабляющий массаж тела (120 мин).</p>
+                <ul class="plan-features">
+                  <li>• 1 гость — 5 100 ₽ (акция будни: 4 080 ₽)</li>
+                  <li>• Для двоих — 9 800 ₽ (акция будни: 7 840 ₽)</li>
+                  <li>• Версия «Макси» 150 мин — от 5 280 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--primary btn--full" data-open-booking data-service="СПА-программа «Душевное равновесие» (мини)">Записаться на программу</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">СПА-массаж и Коруги</h3>
+                <div class="t-quote plan-price">от 2 500 ₽</div>
+                <p class="plan-desc">Авторский массаж тела от Елизаветы Шашкиной или японская правка лица Коруги.</p>
+                <ul class="plan-features">
+                  <li>• СПА-массаж 60 / 90 / 120 мин — от 2 500 ₽</li>
+                  <li>• Коруги-массаж лица (80 мин) — от 3 500 ₽</li>
+                  <li>• Абонементы на 10 сеансов со скидкой</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="СПА-массаж Елизаветы Шашкиной">Выбрать массаж</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">Подарочный сертификат</h3>
+                <div class="t-quote plan-price">от 1 000 ₽</div>
+                <p class="plan-desc">Идеальный подарок близкому человеку — на любую сумму или готовую СПА-программу.</p>
+                <ul class="plan-features">
+                  <li>• Печатный конверт или онлайн-версия</li>
+                  <li>• Подходит для одного гостя или пары</li>
+                  <li>• Поможем подобрать программу под бюджет</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="Подарочный сертификат" data-format="В подарок">Заказать сертификат</button>
+            </article>
+          </div>
+
+          <!-- Complete Interactive Ruled Price Catalog -->
+          <div class="price-catalog" id="priceCatalog">
+            <div class="catalog-row" data-category="spa" data-service="СПА-программа «Душевное равновесие» (мини)" data-price="5 100 ₽ (акция будни 4 080 ₽)" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">СПА-программа «Душевное равновесие» (мини)</div>
+                <div class="catalog-meta">120 мин · кедровая бочка, скрабирование, душ, массаж тела · для двоих 9 800 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 4 080 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="spa" data-service="СПА-программа «Душевное равновесие» (макси)" data-price="6 600 ₽ (акция будни 5 280 ₽)" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">СПА-программа «Душевное равновесие» (макси)</div>
+                <div class="catalog-meta">150 мин · расширенный ритуал · для двоих 12 500 ₽ (будни 10 000 ₽)</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 5 280 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="spa" data-service="СПА-программа «Бархат»" data-price="4 600 ₽ / для двоих 8 600 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">СПА-программа «Бархат»</div>
+                <div class="catalog-meta">90 мин · кедровая бочка, скрабирование, душ, вытяжка из трав · для двоих 8 600 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">4 600 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="spa" data-service="СПА-программа «Медовое наслаждение»" data-price="4 800 ₽ / для двоих 9 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">СПА-программа «Медовое наслаждение»</div>
+                <div class="catalog-meta">Для одного — 4 800 ₽ · для двоих — 9 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">4 800 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="spa" data-service="СПА-программа «В гармонии с собой»" data-price="3 100 ₽ / для двоих 5 600 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">СПА-программа «В гармонии с собой»</div>
+                <div class="catalog-meta">Для одного — 3 100 ₽ · для двоих — 5 600 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">3 100 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="spa" data-service="СПА-программа «Тайны восточной жизни»" data-price="5 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">СПА-программа «Тайны восточной жизни»</div>
+                <div class="catalog-meta">Восточный ритуал глубокого расслабления</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">5 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="massage" data-service="СПА-массаж Елизаветы Шашкиной" data-price="от 2 500 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">СПА-массаж Елизаветы Шашкиной</div>
+                <div class="catalog-meta">60 мин — 2 500 ₽ · 90 мин — 3 750 ₽ · 120 мин — 5 000 ₽ · курс 10 сеансов от 27 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 2 500 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="massage" data-service="Общий массаж тела" data-price="от 2 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Общий массаж тела</div>
+                <div class="catalog-meta">От 60 мин (рекомендуем 120 мин) · курс 10 сеансов — от 18 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 2 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="massage" data-service="Массаж камнями (стоун-терапия)" data-price="от 3 300 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Массаж камнями (стоун-терапия)</div>
+                <div class="catalog-meta">От 80 мин · горячие базальтовые камни · курс 10 сеансов от 29 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 3 300 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="massage" data-service="Арома touch массаж маслами DoTerra" data-price="2 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Арома touch массаж эфирными маслами DoTerra</div>
+                <div class="catalog-meta">50 мин · мягкая ароматерапия · курс 10 сеансов от 18 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">2 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="face" data-service="Коруги-массаж (Японская правка лица)" data-price="от 3 500 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Коруги-массаж (Японская правка лица)</div>
+                <div class="catalog-meta">80 мин · глубокое моделирование овала · курс 10 сеансов — 31 500 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 3 500 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="face" data-service="СПА-массаж лица" data-price="1 700 ₽ (с уходом от 3 000 ₽)" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">СПА-массаж лица</div>
+                <div class="catalog-meta">Классический уход — 1 700 ₽ · с полным уходом — от 3 000 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">1 700 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="face" data-service="Чудо-бочка (кедровая фитобочка)" data-price="800–1 400 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Чудо-бочка (кедровая фитобочка с травами)</div>
+                <div class="catalog-meta">1 гость: 10 мин — 800 ₽ / 15 мин — 1 000 ₽ · вдвоём: 1 200 / 1 400 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 800 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="bath" data-service="Банная СПА-программа для пары" data-price="10 500–14 900 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Банная СПА-программа для пары (выездной формат)</div>
+                <div class="catalog-meta">«Перезагрузка», «Медово-лавандовая», «Цитрусовое удовольствие» · для троих от 20 900 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 10 500 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="bath" data-service="Подарочный сертификат" data-price="от 1 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Подарочный сертификат «ТОР»</div>
+                <div class="catalog-meta">На любую сумму или программу · печатный в конверте или электронный</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Dark Quantified Assurance Strip (#171721) -->
+    <section class="section-dark" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Десять лет спокойствия и заботы в Смоленске</h2>
+        </div>
+
+        <div class="proof-strip">
+          <div class="proof-cell reveal">
+            <div class="t-stat">5.0</div>
+            <div class="proof-label">рейтинг по отзывам гостей</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">2016</div>
+            <div class="proof-label">год основания студии</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">01:00</div>
+            <div class="proof-label">работаем до часа ночи</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">117+</div>
+            <div class="proof-label">живых отзывов ВКонтакте</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: FAQ Objection Handling (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="faq" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Частые вопросы перед визитом</h2>
+        </div>
+
+        <div class="faq-wrap reveal">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="true">
+              <span>Можно ли прийти вдвоём с партнёром или подругой?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Да, большинство СПА-программ («Душевное равновесие», «Бархат», «Медовое наслаждение», «В гармонии с собой») и двухместная кедровая бочка рассчитаны на парное посещение со специальной ценой для двоих.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Как проходит запись и нужно ли что-то брать с собой?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Запись ведётся заранее через ВКонтакте, WhatsApp, Telegram или по телефону +7 (903) 649-33-62. Всё необходимое для комфортного отдыха уже есть в студии — вам достаточно просто прийти к назначенному времени.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Чем отличается дневной и вечерний тариф?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Базовые цены действуют в будни с 09:00 до 20:00. Для сеансов после 20:00 (мы открыты до 01:00 ночи), в выходные и праздничные дни действует повышенный тариф (+25% к базовой стоимости массажа).
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Как быстро можно получить подарочный сертификат?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Электронный сертификат отправим в мессенджер в течение нескольких минут после согласования. Печатный сертификат в фирменном крафтовом конверте можно забрать в студии на ул. Крупской, 64В.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Closing Invitation & Two Dark Choice Cards (#171721) -->
+    <section class="closing-section" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Подарите себе вечер тишины и тепла</h2>
+          <div class="closing-actions">
+            <button type="button" class="btn btn--primary" data-open-booking>Записаться на сеанс</button>
+            <a href="https://vk.ru/67smolensktop" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark">Написать ВКонтакте →</a>
+          </div>
+        </div>
+
+        <div class="closing-cards">
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Записаться на СПА или массаж</h3>
+              <p class="t-body">Подберём программу под ваш запрос, удобное время с 09:00 до 01:00 и формат визита — для одного или вдвоём.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn--secondary-dark" data-open-booking>Выбрать дату и программу →</button>
+            </div>
+          </article>
+
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Оформить подарочный сертификат</h3>
+              <p class="t-body">На любую сумму от 1 000 ₽ или конкретный СПА-ритуал — в фирменном конверте или онлайн за пару минут.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn--secondary-dark" data-open-booking data-service="Подарочный сертификат" data-format="В подарок">Заказать сертификат →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Continuous Dark 4-Column Directory Footer -->
+  <footer class="site-footer" data-nav-theme="dark">
+    <div class="narrative">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-col-title">Программы</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="spa">Душевное равновесие</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="spa">СПА «Бархат»</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="spa">Медовое наслаждение</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="bath">Банные СПА-программы</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Массаж и уход</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="massage">СПА-массаж тела</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="face">Японская правка Коруги</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="massage">Стоун-терапия</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="face">Кедровая фитобочка</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Студия</div>
+          <ul class="footer-list">
+            <li><a href="#programs" class="footer-link">Направления</a></li>
+            <li><a href="#rituals" class="footer-link">Ритуалы и сертификаты</a></li>
+            <li><a href="#faq" class="footer-link">Частые вопросы</a></li>
+            <li><a href="https://vk.ru/topic-118013511_49446159" target="_blank" rel="noopener noreferrer" class="footer-link">Отзывы гостей ВК</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Контакты</div>
+          <ul class="footer-list">
+            <li><a href="tel:+79036493362" class="footer-link">+7 (903) 649-33-62</a></li>
+            <li><a href="https://vk.ru/67smolensktop" target="_blank" rel="noopener noreferrer" class="footer-link">ВКонтакте</a></li>
+            <li><a href="https://t.me/spastydiyaTOP" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a></li>
+            <li><a href="https://wa.me/message/5VNJP3RJSLH5A1" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclosure">
+        <div>© СПА-студия «ТОР», 2026</div>
+        <div>
+          СПА-студия телесно-ориентированной релаксации Елизаветы Шашкиной. г. Смоленск, ул. Крупской, д. 64В. Работаем ежедневно с 09:00 до 01:00 по предварительной записи. Услуги носят оздоровительный и релаксационный характер, не являются медицинскими.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div class="modal-sub">СПА-студия «ТОР» · ул. Крупской, 64В</div>
+          <h2 class="t-heading" id="bookingModalTitle">Запись на сеанс</h2>
+        </div>
+        <button type="button" class="modal-close" id="bookingModalClose" aria-label="Закрыть окно">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <label for="bookingService" class="field-label">Программа или услуга</label>
+          <select id="bookingService" class="field-control">
+            <option value="СПА-программа «Душевное равновесие» (мини)" data-price="от 4 080 ₽">Душевное равновесие (мини, 120 мин) — от 4 080 ₽</option>
+            <option value="СПА-программа «Душевное равновесие» (макси)" data-price="от 5 280 ₽">Душевное равновесие (макси, 150 мин) — от 5 280 ₽</option>
+            <option value="СПА-программа «Бархат»" data-price="4 600 ₽">СПА-программа «Бархат» (90 мин) — 4 600 ₽</option>
+            <option value="СПА-программа «Медовое наслаждение»" data-price="4 800 ₽">СПА-программа «Медовое наслаждение» — 4 800 ₽</option>
+            <option value="СПА-программа «В гармонии с собой»" data-price="3 100 ₽">СПА-программа «В гармонии с собой» — 3 100 ₽</option>
+            <option value="СПА-программа «Тайны восточной жизни»" data-price="5 000 ₽">СПА-программа «Тайны восточной жизни» — 5 000 ₽</option>
+            <option value="СПА-массаж Елизаветы Шашкиной" data-price="от 2 500 ₽">СПА-массаж Елизаветы Шашкиной — от 2 500 ₽</option>
+            <option value="Коруги-массаж (Японская правка лица)" data-price="от 3 500 ₽">Коруги-массаж (Японская правка лица) — от 3 500 ₽</option>
+            <option value="Массаж камнями (стоун-терапия)" data-price="от 3 300 ₽">Массаж камнями (стоун-терапия) — от 3 300 ₽</option>
+            <option value="Общий массаж тела" data-price="от 2 000 ₽">Общий массаж тела — от 2 000 ₽</option>
+            <option value="Арома touch массаж маслами DoTerra" data-price="2 000 ₽">Арома touch массаж DoTerra — 2 000 ₽</option>
+            <option value="СПА-массаж лица" data-price="1 700 ₽">СПА-массаж лица — 1 700 ₽</option>
+            <option value="Чудо-бочка (кедровая фитобочка)" data-price="от 800 ₽">Чудо-бочка (кедровая фитобочка) — от 800 ₽</option>
+            <option value="Банная СПА-программа для пары" data-price="от 10 500 ₽">Банная СПА-программа для пары — от 10 500 ₽</option>
+            <option value="Подарочный сертификат" data-price="от 1 000 ₽">Подарочный сертификат — от 1 000 ₽</option>
+          </select>
+        </div>
+
+        <div>
+          <span class="field-label">Формат визита</span>
+          <div class="format-pills" role="radiogroup" aria-label="Формат визита">
+            <button type="button" class="format-pill is-active" data-format-opt="Для одного">Для одного</button>
+            <button type="button" class="format-pill" data-format-opt="Для двоих">Для двоих</button>
+            <button type="button" class="format-pill" data-format-opt="В подарок">В подарок</button>
+          </div>
+        </div>
+
+        <div class="modal-summary" id="modalSummary">
+          <strong id="summaryTitle">СПА-программа «Душевное равновесие» (мини)</strong>
+          <span id="summaryDetails">Для одного · от 4 080 ₽ · Ежедневно 09:00–01:00</span>
+        </div>
+
+        <div class="modal-actions">
+          <a href="https://vk.me/67smolensktop" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">
+            Записаться через ВКонтакте
+          </a>
+          <a href="https://wa.me/message/5VNJP3RJSLH5A1" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark btn--full">
+            Написать в WhatsApp
+          </a>
+          <a href="tel:+79036493362" class="btn btn--secondary-dark btn--full">
+            Позвонить +7 (903) 649-33-62
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
